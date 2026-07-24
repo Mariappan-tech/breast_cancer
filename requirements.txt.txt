@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+randomforestclassifier
+labelencoder
+xgboost
+matplotlib
+joblib
+vscode
+notebook
